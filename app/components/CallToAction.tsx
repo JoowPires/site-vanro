@@ -12,8 +12,9 @@ export default function CallToAction() {
           Descubra a diferença de trabalhar com tecidos que inspiram e perduram.
         </p>
         <Link
-          href="#contato"
+          href="https://web.whatsapp.com/"
           className="inline-block bg-brand-accent text-white font-body font-bold py-4 px-10 rounded-full shadow-lg hover:bg-opacity-90 transition-colors duration-300 text-lg"
+        target='blank'
         >
           Entre em Contato Agora
         </Link>
