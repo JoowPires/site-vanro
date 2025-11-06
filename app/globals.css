@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/* * As diretivas do Tailwind. 
+ * (Se "@tailwind" não funcionar, use "@import 'tailwindcss';" como você fez antes)
+*/
+@import "tailwindcss" base;
+@import "tailwindcss" components;
+@import "tailwindcss" utilities;
+
+/* Backgrounds */
+.bg-brand-primary { background-color: #485A88; } /* Azul Jeans (NOVO) */
+.bg-brand-secondary { background-color: #FAFAFA; } /* Quase branco (Mantém) */
+.bg-brand-accent { background-color: #C06A52; } /* Terracota (NOVO) */
+.bg-brand-light { background-color: #FFFFFF; } /* Branco (Mantém) */
+.bg-brand-dark { background-color: #212529; } /* Preto suave (Mantém) */
+
+/* Textos */
+.text-brand-primary { color: #485A88; } /* Azul Jeans (NOVO) */
+.text-brand-accent { color: #C06A52; } /* Terracota (NOVO) */
+.text-brand-dark { color: #212529; } /* Preto suave (Mantém) */
+.text-gray-text { color: #6C757D; } /* Cinza (Mantém) */
+
+/* Bordas */
+.border-brand-accent { border-color: #C06A52; } /* Terracota (NOVO) */
+
+/* --- Nossas Fontes --- */
+/* (O app/layout.tsx ainda importa as fontes do Google) */
+.font-heading { font-family: 'Playfair Display', serif; }
+.font-body { font-family: 'Inter', sans-serif; }
+
+
+/* --- Classes de Hover e Utilidades --- */
+/* (Necessárias para os componentes) */
+
+.hover\:text-brand-accent:hover { color: #C06A52; } /* Terracota (NOVO) */
+.hover\:bg-opacity-90:hover { opacity: 0.9; }
+.hover\:scale-110:hover { transform: scale(1.1); }
+.hover\:underline:hover { text-decoration: underline; }
+
+.group:hover .group-hover\:scale-110 {
+  transform: scale(1.1);
+}
+.group:hover .group-hover\:translate-x-1 {
+  transform: translateX(0.25rem);
+}
+/* Backgrounds */
+.bg-brand-primary { background-color: #485A88; } /* Azul Jeans (NOVO) */
+/* ... */
+.bg-brand-dark { background-color: #212529; } /* Preto suave (Mantém) */
+/*
+============================================================
+Estilos do Carrossel
+============================================================
+*/
+.embla {
+  overflow: hidden;
+}
+.embla__container {
+  display: flex;
+}
+.embla__slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  position: relative;
+}
