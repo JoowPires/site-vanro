@@ -3,25 +3,25 @@ import ProductCard from './ProductCard'
 const tecidos = [
   {
     id: 1,
-    nome: 'Linho Belga Premium',
+    nome: 'Aqui pode colocar o que quiser',
     descricao: 'Linho 100% puro com certificação, ideal para roupas de verão, estofamento e cortinas.',
     imagem: '/images/produto-linho.jpg',
   },
   {
     id: 2,
-    nome: 'Seda Pura Jacquard',
+    nome: 'Aqui também',
     descricao: 'Seda luxuosa com padronagem jacquard delicada, perfeita para alta costura.',
     imagem: '/images/produto-seda.jpg',
   },
   {
     id: 3,
-    nome: 'Algodão Egípcio 400 Fios',
+    nome: 'nesse tambem',
     descricao: 'Algodão de fibra longa, extremamente macio e resistente. Excelente para camisaria de luxo.',
     imagem: '/images/produto-algodao.jpg',
   },
   {
     id: 4,
-    nome: 'Viscose Crepe Estampada',
+    nome: 'E no site todos',
     descricao: 'Viscose com textura crepe, caimento fluido e estampas exclusivas.',
     imagem: '/images/produto-viscose.jpg',
   },

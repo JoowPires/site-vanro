@@ -18,11 +18,18 @@ const images = [
     title: 'Conforto e Durabilidade do Linho',
     subtitle: 'Fibras naturais para projetos sustentáveis.',
   },
+    {
+    src: '/images/Todos-tecidos.jpg',
+    alt: 'Traabalhamos com todos os tipos de tecidos',
+    title: 'Variedade em Tecidos ',
+    subtitle: 'Tudo que você precisa em um só lugar.',
+  },
+  
 ]
 
 export default function HeroCarousel() {
   const AutoplayPlugin = (Autoplay as any).default || Autoplay
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [AutoplayPlugin({ delay: 5000 })]) 
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [AutoplayPlugin({ delay: 7000 })]) 
   const [selectedIndex, setSelectedIndex] = useState(0)
   const [isMounted, setIsMounted] = useState(false) // Para correção de hidratação
   
